@@ -1,0 +1,243 @@
+ .{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+ 
+ html{
+    scroll-behavior: smooth;
+ }
+
+
+body {
+    background: linear-gradient(to right, #0f172a, #1e293b);
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+/* Navbar */
+.navbar {
+    background-color: rgba(255, 255, 255, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 50px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+.nav-links a {
+    color: #ec6809;
+    text-decoration: #0f172a;
+    padding: 20px 15px;
+    display: inline-block;
+    border-style: groove;
+    border-color: #38bdf8;
+    border-radius: 18px;
+    transition: 0.3s all;   
+}
+.nav-links a:hover{
+    background-color: #d85e0d;
+    color: black;
+    transform: scale3d(2,2,4)
+}
+
+/* Portfolio title */
+.title {
+    font-size: 36px;
+    cursor: pointer;
+}
+
+/* First half color */
+.first {
+    color: #38bdf8;
+    transition: 0.4s;
+}
+
+/* Second half color */
+.second {
+    color: #f97316;
+    transition: 0.4s;
+}
+
+/* Hover effect */
+.title:hover .first {
+    color: #f97316;
+}
+
+.title:hover .second {
+    color: #38bdf8;
+}
+
+/* Navbar items */
+.about {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.about:hover {
+    color: #38bdf8;
+    transform: scale(1.1);
+}
+
+/* Main Section */
+.main-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px;
+}
+
+/* Text section */
+.myself {
+    width: 50%;
+}
+
+.myself h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    color: #38bdf8;
+}
+
+.myself p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    color: #e2e8f0;
+}
+
+/* Hero Circle */
+.hero {
+    position: relative;
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Rotating border */
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #f87e38, #f97316, #38bdf8);
+    animation: rotateBorder 4s linear infinite;
+    z-index: 1;
+}
+
+/* Stable image */
+.hero img {
+    position: relative;
+    width: 92%;
+    height: 92%;
+    border-radius: 50%;
+    object-fit: cover;
+    z-index: 2;
+    border: 6px solid #0f172a;
+}
+
+/* Animation */
+@keyframes rotateBorder {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+@media (max-width: 768px) {
+    
+    .main-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px;
+    }
+
+    .myself {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .hero {
+        width: 250px;
+        height: 250px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .title {
+        font-size: 30px;
+    }
+}
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    
+}
+.card{
+    background:#1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+    
+}
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.button{
+    margin-top: 10px;
+    
+}
+.button a {
+    text-decoration: none;
+    padding: 8px 15px;
+    background: #d85e0d;
+    color: black;
+    border-radius: 6px;
+    margin-right: 10px;
+    display: inline-block;
+    transition: 0.3s;
+}
+.button a:hover {
+    transform: scale(1.05);
+    color: black;
+    background: whitesmoke;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+.card:hover {
+    transform: translateY(-20px);
+}
+.bar{
+    width: 60%;
+    height: 10px;
+    background: gray;
+    margin: auto;
+    border-radius: 10px;
+}
+.fill{
+    height: 100%;
+    background: orange;
+}
+.html{width: 90%;}
+.css{width: 80%;}
+.youtube{width: 70%;}
+.excel{width: 70%;}
+.scilab{width: 60%;}
+.LT-spice{width: 50%;}
+.micro{width: 50%;}
+.microsoft{width: 80%;}
+.python{width: 70%;}
+.sql{width: 70%;}
+.canva{width: 80%;}
+.AI-TOOLS{width: 90%;}
